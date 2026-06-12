@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}Analysis Report{% endblock %}
+
+{% block content %}
+
+<div class="report-header text-center">
+  <h2>Resume Analysis Report</h2>
+</div>
+
+<!-- SCORE -->
+<div class="score-box text-center">
+  <div class="score-circle">
+    {{ result.score }}
+  </div>
+  <p>ATS Score</p>
+</div>
+
+<!-- GRID -->
+<div class="row g-3">
+
+  <div class="col-md-6">
+    <div class="card-box">
+      <h5>Skills</h5>
+      <p>{{ result.skills }}</p>
+    </div>
+  </div>
+
+  <div class="col-md-6">
+    <div class="card-box">
+      <h5>Missing Skills</h5>
+      <p>{{ result.missing_skills }}</p>
+    </div>
+  </div>
+
+  <div class="col-md-6">
+    <div class="card-box">
+      <h5>Improvements</h5>
+      <p>{{ result.improvements }}</p>
+    </div>
+  </div>
+
+  <div class="col-md-6">
+    <div class="card-box">
+      <h5>Experience</h5>
+      <p>{{ result.experience }}</p>
+    </div>
+  </div>
+
+</div>
+
+{% endblock %}
